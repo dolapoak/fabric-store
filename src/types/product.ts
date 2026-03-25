@@ -6,4 +6,5 @@ export interface Product {
   price_per_yard: number;
   image_url: string;
   stock_yards: number;
+  quantity: number;
 }
